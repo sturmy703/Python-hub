@@ -1,415 +1,97 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ff75a9">
-<title>For LORNA MY BABE❤️</title>
-
+<title>Gemini Bank — Demo</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap');
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  min-height: 100vh;
-  font-family: 'Poppins', sans-serif;
-  color: #71334f;
-  background:
-    radial-gradient(circle at 20% 20%, #fff1f7, transparent 35%),
-    radial-gradient(circle at 80% 80%, #ffc1dc, transparent 40%),
-    linear-gradient(135deg, #ffe5f0, #ffb6d2, #ffdce9);
-  overflow-x: hidden;
-}
-
-.hearts {
-  position: fixed;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.heart {
-  position: absolute;
-  bottom: -40px;
-  animation: floatUp linear infinite;
-  opacity: .7;
-}
-
-@keyframes floatUp {
-  to {
-    transform: translateY(-115vh) rotate(360deg);
-    opacity: 0;
-  }
-}
-
-.container {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 25px 16px;
-  position: relative;
-  z-index: 1;
-}
-
-.card {
-  width: 100%;
-  max-width: 440px;
-  text-align: center;
-  padding: 35px 24px;
-  border: 1px solid rgba(255,255,255,.75);
-  border-radius: 30px;
-  background: rgba(255,255,255,.65);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  box-shadow: 0 20px 60px rgba(192,65,116,.18);
-  animation: appear .8s ease;
-}
-
-@keyframes appear {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.small {
-  font-size: 12px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: #d35d91;
-  font-weight: 600;
-}
-
-h1 {
-  font-family: 'Great Vibes', cursive;
-  color: #e34c8c;
-  font-size: clamp(55px, 14vw, 76px);
-  font-weight: 400;
-  margin: 12px 0;
-}
-
-h2 {
-  color: #c4477d;
-  font-size: 23px;
-  margin: 15px 0;
-}
-
-p {
-  font-size: 14px;
-  line-height: 1.9;
-  color: #81516a;
-}
-
-.big-heart {
-  font-size: 65px;
-  margin: 15px 0;
-  animation: beat 1.3s infinite;
-}
-
-@keyframes beat {
-  0%,100% { transform: scale(1); }
-  50% { transform: scale(1.17); }
-}
-
-button {
-  border: none;
-  cursor: pointer;
-  font-family: inherit;
-  font-size: 14px;
-  font-weight: 600;
-  border-radius: 50px;
-  padding: 14px 24px;
-  transition: .25s;
-}
-
-button:active {
-  transform: scale(.96);
-}
-
-.primary {
-  color: white;
-  background: linear-gradient(135deg,#ff5c9c,#e83d83);
-  box-shadow: 0 8px 22px rgba(232,61,131,.3);
-  margin-top: 23px;
-}
-
-.primary:hover {
-  transform: translateY(-3px);
-}
-
-.secondary {
-  color: #c4477d;
-  background: #ffe3ef;
-  margin: 10px 5px;
-}
-
-.hidden {
-  display: none !important;
-}
-
-.envelope {
-  width: 190px;
-  height: 125px;
-  background: #ff91b9;
-  margin: 30px auto;
-  position: relative;
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 12px 25px #d96b9940;
-  overflow: hidden;
-}
-
-.envelope:before {
-  content: "";
-  position: absolute;
-  top: 0;
-  border-top: 68px solid #ffb0ce;
-  border-left: 95px solid transparent;
-  border-right: 95px solid transparent;
-}
-
-.envelope span {
-  position: relative;
-  z-index: 2;
-  font-size: 32px;
-  margin-top: 25px;
-}
-
-.letter {
-  background: #fff9fc;
-  padding: 24px 20px;
-  border-radius: 18px;
-  border: 1px solid #ffd2e3;
-  text-align: left;
-  margin-top: 20px;
-}
-
-.letter p {
-  margin: 10px 0;
-}
-
-.signature {
-  font-family: 'Great Vibes', cursive;
-  font-size: 34px;
-  color: #e34c8c;
-  text-align: right;
-  margin-top: 20px;
-}
-
-.question {
-  margin-top: 25px;
-  font-weight: 600;
-  color: #b83d76;
-  font-size: 18px;
-}
-
-.button-area {
-  margin-top: 15px;
-}
-
-.final-message {
-  font-family: 'Great Vibes', cursive;
-  font-size: 38px;
-  color: #e34c8c;
-  margin: 20px 0;
-}
-
-.footer {
-  margin-top: 25px;
-  font-size: 10px;
-  letter-spacing: 2px;
-  color: #bc7896;
-}
-
-@media(max-width:380px) {
-  .card { padding: 28px 17px; }
-}
+:root{--bg:#080d18;--panel:#111a2b;--panel2:#172338;--line:#26354d;--text:#f2f6ff;--muted:#94a4bd;--cyan:#61e5d4;--blue:#668cff;--red:#ff718b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#142b4a 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding:28px 20px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.1rem;letter-spacing:.4px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#08111e;font-size:22px;font-weight:900;box-shadow:0 8px 25px #61e5d433}
+.pill{border:1px solid #3c526c;background:#142238;color:#b9c8dc;border-radius:999px;padding:8px 12px;font-size:.78rem}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-bottom:18px}.card{background:linear-gradient(145deg,#152238,#101827);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 18px 50px #0002}
+.balance-card{position:relative;overflow:hidden;min-height:230px}.balance-card:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;border:1px solid #ffffff12;right:-65px;top:-85px;box-shadow:0 0 0 28px #ffffff05,0 0 0 58px #ffffff04}
+.eyebrow{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:1.5px}.balance{font-size:clamp(2.4rem,6vw,3.8rem);font-weight:800;letter-spacing:-2px;margin:16px 0 8px}.balance small{font-size:1rem;color:var(--muted);letter-spacing:0}.balance-foot{color:var(--cyan);font-size:.85rem}
+.stat{display:flex;flex-direction:column;justify-content:space-between;min-height:230px}.stat-top{display:flex;justify-content:space-between;align-items:center}.stat-icon{background:#20354e;color:var(--cyan);border-radius:12px;padding:12px}.stat-value{font-size:2rem;font-weight:750;margin:12px 0}.stat p{color:var(--muted);margin:0;font-size:.9rem}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:26px 0 14px}.section-head h2{font-size:1.1rem;margin:0}.section-head span{color:var(--muted);font-size:.82rem}
+.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.action{border:1px solid var(--line);background:#121d2e;border-radius:18px;padding:18px;cursor:pointer;color:var(--text);text-align:left;transition:.2s}.action:hover{transform:translateY(-3px);border-color:#5d8cff}.action .symbol{font-size:1.45rem;margin-bottom:10px}.action strong{display:block;margin-bottom:5px}.action small{color:var(--muted)}
+.content{display:grid;grid-template-columns:1.35fr .8fr;gap:18px;margin-top:18px}.transactions{padding:0;overflow:hidden}.transaction-head{padding:22px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.transaction-head h2{margin:0;font-size:1.05rem}.rows{padding:0 24px}.tx{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid #26354d88}.tx:last-child{border:0}.txicon{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:#20334a}.txinfo{flex:1}.txinfo strong{display:block;font-size:.9rem}.txinfo small{color:var(--muted);font-size:.75rem}.amount{font-weight:700}.credit{color:var(--cyan)}.debit{color:var(--red)}
+.quick{display:flex;flex-direction:column;gap:14px}.quick .card h2{margin:0 0 14px;font-size:1.05rem}.meter{height:8px;border-radius:99px;background:#26354d;overflow:hidden;margin:12px 0}.meter div{height:100%;width:64%;background:linear-gradient(90deg,var(--cyan),var(--blue));border-radius:99px}.quick p{font-size:.85rem;color:var(--muted);line-height:1.6}
+footer{text-align:center;color:#65758d;font-size:.75rem;margin-top:28px}
+.modal{position:fixed;inset:0;background:#030711bb;display:none;place-items:center;padding:20px;z-index:5}.modal.show{display:grid}.dialog{width:min(420px,100%);background:#121d2e;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 30px 90px #0008}.dialog h2{margin:0 0 8px}.dialog p{color:var(--muted);font-size:.88rem}.dialog label{display:block;margin:18px 0 8px;font-size:.82rem;color:#b9c8dc}.dialog input{width:100%;padding:14px;border-radius:12px;border:1px solid #354762;background:#091321;color:white;font:inherit;outline:none}.dialog input:focus{border-color:var(--cyan)}.btns{display:flex;gap:10px;margin-top:18px}.btn{flex:1;border:0;border-radius:12px;padding:13px;font-weight:750;cursor:pointer}.primary{background:linear-gradient(90deg,var(--cyan),#8aa5ff);color:#07111d}.secondary{background:#26354d;color:#dce7f7}.notice{font-size:.76rem;color:#7f91ab;margin-top:12px}
+@media(max-width:720px){.hero,.content{grid-template-columns:1fr}.actions{grid-template-columns:1fr}.action{display:flex;align-items:center;gap:14px}.action .symbol{margin:0}.action small{display:block}.wrap{padding:18px 14px}.card{padding:20px}.balance-card,.stat{min-height:190px}}
 </style>
 </head>
-
 <body>
-
-<div class="hearts" id="hearts"></div>
-
-<main class="container">
-
-  <!-- WELCOME -->
-  <section class="card" id="welcome">
-    <div class="small">A little something for someone special</div>
-    <div class="big-heart">💗</div>
-    <h1>Hey lorna </h1>
-    <p>
-      Someone has something special to tell you...
-      And I think you deserve to hear it.
-    </p>
-    <button class="primary" onclick="openLetter()">
-      Open your surprise 💌
-    </button>
-    <div class="footer">MADE WITH LOVE • JUST FOR YOU</div>
-  </section>
-
-  <!-- LETTER -->
-  <section class="card hidden" id="letter">
-    <div class="small">A little letter from my heart</div>
-    <h1>Dear lorna </h1>
-
-    <div class="envelope">
-      <span>💌</span>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="logo">G</div><div>GEMINI <span style="color:var(--cyan)">BANK</span><div style="font-size:.68rem;color:var(--muted);font-weight:500;letter-spacing:1.4px;margin-top:3px">DIGITAL DEMO</div></div></div>
+    <div class="pill">● Demo account · No real money</div>
+  </header>
+  <section class="hero">
+    <div class="card balance-card">
+      <div class="eyebrow">Available balance</div>
+      <div class="balance"><small>KES</small> <span id="balance">5,000.00</span></div>
+      <div class="balance-foot">↗ Your demo account is ready</div>
+      <div style="position:absolute;bottom:22px;right:24px;color:#91a5c1;font-size:.78rem">•••• &nbsp; 2048</div>
     </div>
-
-    <div class="letter">
-      <p>Hey lorna ❤️,</p>
-
-      <p>
-        I don't know if you realize how special you are,
-        but there's something about you that makes an
-        ordinary moment feel a little more beautiful.
-      </p>
-
-      <p>
-        Your smile, your presence, and the little things
-        about you have a way of making someone smile
-        without even trying.
-      </p>
-
-      <p>
-        I'm not here to make big promises or use fancy
-        words. I just wanted you to know that you are
-        appreciated, admired, and genuinely special.
-      </p>
-
-      <p>
-        If this little website makes you smile even for
-        a second, then mission accomplished. 🥹
-      </p>
-
-      <div class="signature">Someone who thinks you're special ❤️</div>
+    <div class="card stat">
+      <div class="stat-top"><div class="eyebrow">Transactions</div><div class="stat-icon">↔</div></div>
+      <div><div class="stat-value" id="count">0</div><p>Activity recorded in this session</p></div>
+      <div class="pill" style="width:max-content">Live demo ledger</div>
     </div>
-
-    <button class="primary" onclick="showQuestion()">
-      There's one more thing... 💕
-    </button>
   </section>
-
-  <!-- QUESTION -->
-  <section class="card hidden" id="question">
-    <div class="big-heart">🥹💗</div>
-    <div class="small">One tiny question</div>
-    <h1>LORNA </h1>
-
-    <p class="question">
-      Can I have the privilege of making you smile
-      a little more often? 💕
-    </p>
-
-    <div class="button-area">
-      <button class="primary" onclick="sayYes()">
-        YES! 💖
-      </button>
-
-      <button class="secondary" id="noBtn" onclick="sayNo()">
-        Let me think 🙈
-      </button>
+  <div class="section-head"><h2>Quick actions</h2><span>Choose an operation</span></div>
+  <section class="actions">
+    <button class="action" onclick="openModal('deposit')"><div class="symbol">＋</div><div><strong>Deposit funds</strong><small>Add money to demo balance</small></div></button>
+    <button class="action" onclick="openModal('withdraw')"><div class="symbol">↗</div><div><strong>Withdraw</strong><small>Move funds out of demo balance</small></div></button>
+    <button class="action" onclick="showBalance()"><div class="symbol">◉</div><div><strong>Check balance</strong><small>View available funds</small></div></button>
+  </section>
+  <section class="content">
+    <div class="card transactions">
+      <div class="transaction-head"><h2>Recent transactions</h2><span class="pill" id="txlabel">0 entries</span></div>
+      <div class="rows" id="rows"><div style="padding:28px 0;color:var(--muted);text-align:center">No activity yet. Make a demo deposit.</div></div>
     </div>
-    <p id="hint" style="margin-top:15px;font-size:12px;"></p>
+    <aside class="quick">
+      <div class="card"><h2>Account overview</h2><div class="eyebrow">Demo account health</div><div class="meter"><div></div></div><p>Everything is running smoothly. This is a front-end simulation; no bank, payment service, or real account is connected.</p></div>
+      <div class="card"><h2>Security note</h2><p>Demo mode only. Balances and transaction records are stored in this browser session for display. Do not enter actual banking credentials or sensitive financial information.</p></div>
+    </aside>
   </section>
-
-  <!-- FINAL SURPRISE -->
-  <section class="card hidden" id="final">
-    <div class="big-heart">💞</div>
-    <div class="small">A little happiness unlocked</div>
-    <h1>LORNA!</h1>
-
-    <div class="final-message">
-      You just made my day!
-    </div>
-
-    <p>
-      No matter where life takes us, I hope you never
-      forget how wonderful you are.
-    </p>
-
-    <p style="margin-top:18px;">
-      Keep smiling, beautiful. The world looks better
-      with your smile in it. ❤️
-    </p>
-
-    <div class="footer">ENDLESS LITTLE HEARTS FOR YOU 💗</div>
-  </section>
-
-</main>
-
+  <footer>GEMINI BANK · FRONT-END CONCEPT · NOT A REAL FINANCIAL SERVICE</footer>
+</div>
+<div class="modal" id="modal">
+  <div class="dialog">
+    <h2 id="modalTitle">Deposit funds</h2><p id="modalDesc">Enter an amount to continue.</p>
+    <label for="amount">Amount (KES)</label><input id="amount" type="number" min="1" step="0.01" placeholder="e.g. 457.00">
+    <div class="btns"><button class="btn secondary" onclick="closeModal()">Cancel</button><button class="btn primary" onclick="submitAmount()">Confirm</button></div>
+    <div class="notice">Simulation only — no real funds are transferred.</div>
+  </div>
+</div>
 <script>
-const heartBox = document.getElementById("hearts");
-
-function createHeart() {
-  const heart = document.createElement("span");
-  heart.className = "heart";
-  heart.innerHTML = ["💗","💕","💖","🌸","✨"][
-    Math.floor(Math.random() * 5)
-  ];
-
-  heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = (12 + Math.random() * 20) + "px";
-  heart.style.animationDuration = (5 + Math.random() * 7) + "s";
-
-  heartBox.appendChild(heart);
-
-  setTimeout(() => heart.remove(), 12000);
+let balance=5000, transactions=[], operation='deposit';
+const fmt=n=>n.toLocaleString('en-KE',{minimumFractionDigits:2,maximumFractionDigits:2});
+function render(){
+ document.getElementById('balance').textContent=fmt(balance);
+ document.getElementById('count').textContent=transactions.length;
+ document.getElementById('txlabel').textContent=transactions.length+' entr'+(transactions.length===1?'y':'ies');
+ const rows=document.getElementById('rows');
+ if(!transactions.length){rows.innerHTML='<div style="padding:28px 0;color:var(--muted);text-align:center">No activity yet. Make a demo deposit.</div>';return}
+ rows.innerHTML=transactions.slice().reverse().map(t=>`<div class="tx"><div class="txicon">${t.type==='deposit'?'＋':'↗'}</div><div class="txinfo"><strong>${t.type==='deposit'?'Deposit funds':'Withdrawal'}</strong><small>${t.date}</small></div><div class="amount ${t.type==='deposit'?'credit':'debit'}">${t.type==='deposit'?'+':'−'} KES ${fmt(t.amount)}</div></div>`).join('');
 }
-
-setInterval(createHeart, 450);
-
-function show(id) {
-  ["welcome","letter","question","final"].forEach(section => {
-    document.getElementById(section).classList.add("hidden");
-  });
-
-  document.getElementById(id).classList.remove("hidden");
-  window.scrollTo({top:0, behavior:"smooth"});
+function openModal(type){operation=type;document.getElementById('modalTitle').textContent=type==='deposit'?'Deposit funds':'Withdraw funds';document.getElementById('modalDesc').textContent=type==='deposit'?'Add an amount to your demo balance.':'Enter an amount to withdraw from your demo balance.';document.getElementById('amount').value='';document.getElementById('modal').classList.add('show');setTimeout(()=>document.getElementById('amount').focus(),100)}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function submitAmount(){
+ const amount=Number(document.getElementById('amount').value);
+ if(!Number.isFinite(amount)||amount<=0){alert('Enter a valid amount greater than zero.');return}
+ if(operation==='withdraw'&&amount>balance){alert('Insufficient demo balance.');return}
+ balance+=operation==='deposit'?amount:-amount;
+ transactions.push({type:operation,amount,date:new Date().toLocaleString('en-KE')});
+ closeModal();render();
 }
-
-function openLetter() {
-  show("letter");
-}
-
-function showQuestion() {
-  show("question");
-}
-
-let noCount = 0;
-
-function sayNo() {
-  const messages = [
-    "Are you really sure? 🥺",
-    "Just one little smile? 🙈",
-    "I'll wait patiently then 😂",
-    "You can take your time 💗"
-  ];
-
-  document.getElementById("hint").textContent =
-    messages[Math.min(noCount, messages.length - 1)];
-
-  noCount++;
-}
-
-function sayYes() {
-  show("final");
-
-  for(let i = 0; i < 35; i++) {
-    setTimeout(createHeart, i * 70);
-  }
-}
+function showBalance(){alert('Available demo balance: KES '+fmt(balance))}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+render();
 </script>
-
 </body>
 </html>
-
